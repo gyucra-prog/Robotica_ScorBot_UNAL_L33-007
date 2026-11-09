@@ -241,7 +241,6 @@
     <axis xyz="0 1 0"/>
     <limit lower="-0.035" upper="0"
            effort="5.0" velocity="0.5"/>
-    <mimic joint="gripper" multiplier="1"/>
   </joint>
 
   <!-- ROS 2 Control (Sin state_interface de velocity para evitar conflictos de bucle cerrado) -->
@@ -253,37 +252,50 @@
     <joint name="joint_1">
       <command_interface name="position"/>
       <state_interface name="position"/>
+      <state_interface name="velocity"/>
+      <state_interface name="effort"/>
     </joint>
 
     <joint name="joint_2">
       <command_interface name="position"/>
       <state_interface name="position"/>
+      <state_interface name="velocity"/>
+      <state_interface name="effort"/>
     </joint>
 
     <joint name="joint_3">
       <command_interface name="position"/>
       <state_interface name="position"/>
+      <state_interface name="velocity"/>
+      <state_interface name="effort"/>
     </joint>
 
     <joint name="joint_4">
       <command_interface name="position"/>
       <state_interface name="position"/>
+      <state_interface name="velocity"/>
+      <state_interface name="effort"/>
     </joint>
 
     <joint name="joint_5">
       <command_interface name="position"/>
       <state_interface name="position"/>
+      <state_interface name="velocity"/>
+      <state_interface name="effort"/>
     </joint>
 
     <joint name="gripper">
       <command_interface name="position"/>
       <state_interface name="position"/>
+      <state_interface name="velocity"/>
+      <state_interface name="effort"/>
     </joint>
 
     <joint name="gripper_mimic">
-      <param name="mimic">gripper</param>
-      <param name="multiplier">1</param>
-      <state_interface name="position"/>
+     <command_interface name="position"/>
+     <state_interface name="position"/>
+     <state_interface name="velocity"/>
+     <state_interface name="effort"/>
     </joint>
   </ros2_control>
 
