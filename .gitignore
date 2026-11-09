@@ -1,10 +1,35 @@
+# ROS 2 / colcon
 build/
 install/
 log/
+
+# Python
 __pycache__/
-*.pyc
-*.pyo
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.venv/
+venv/
+
+# IDE
 .vscode/
 .idea/
-*.swp
-*.bak
+
+# Sistema
+.DS_Store
+Thumbs.db
+
+# Gazebo
+.gazebo/
+*.log
+
+# Datos de simulación
+*.bag
+*.db3
+
+# Credenciales
+.env
+.env.*
+!.env.example
+*.pem
+*.key
