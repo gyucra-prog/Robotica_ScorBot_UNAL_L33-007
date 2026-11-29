@@ -1,0 +1,38 @@
+VALIDACION SCORBOT-ER 5PLUS
+REPETIBILIDAD: 10 CICLOS
+
+Ciclos completados: 10/10
+
+ESTADISTICAS DE POSICION FINAL
+
+joint_1
+  Error medio absoluto: 0.00000000 rad
+  Error máximo absoluto: 0.00000000 rad
+  Desviación entre ciclos: 0.00000000 rad
+  Posición media final: 0.00000000 rad
+
+joint_2
+  Error medio absoluto: 0.00000000 rad
+  Error máximo absoluto: 0.00000000 rad
+  Desviación entre ciclos: 0.00000000 rad
+  Posición media final: 0.00000000 rad
+
+joint_3
+  Error medio absoluto: 0.00000000 rad
+  Error máximo absoluto: 0.00000000 rad
+  Desviación entre ciclos: 0.00000000 rad
+  Posición media final: 0.00000000 rad
+
+joint_4
+  Error medio absoluto: 0.00000000 rad
+  Error máximo absoluto: 0.00000000 rad
+  Desviación entre ciclos: 0.00000000 rad
+  Posición media final: 0.00000000 rad
+
+joint_5
+  Error medio absoluto: 0.00000000 rad
+  Error máximo absoluto: 0.00000000 rad
+  Desviación entre ciclos: 0.00000000 rad
+  Posición media final: -0.00000000 rad
+
+ESTADISTICAS DE EFFORT POR ARTICULACION\nUnidades esperadas: N·m para joints rotacionales.\nmax_abs: maximo valor absoluto; RMS: valor eficaz.\n\njoint_1\n  Movimiento: max_abs=0.001363 N·m | min=0.000000 N·m | max=0.001363 N·m | media=0.000304 N·m | RMS=0.000422 N·m | validas=10004 | ausentes=0\n  Pausa en objetivo: max_abs=0.000000 N·m | min=0.000000 N·m | max=0.000000 N·m | media=0.000000 N·m | RMS=0.000000 N·m | validas=2001 | ausentes=0\n  Pausa en retorno: max_abs=0.000000 N·m | min=0.000000 N·m | max=0.000000 N·m | media=0.000000 N·m | RMS=0.000000 N·m | validas=2001 | ausentes=0\n\njoint_2\n  Movimiento: max_abs=1.831293 N·m | min=-1.831293 N·m | max=-0.029400 N·m | media=-0.932992 N·m | RMS=1.153816 N·m | validas=10004 | ausentes=0\n  Pausa en objetivo: max_abs=1.831293 N·m | min=-1.831293 N·m | max=-1.831291 N·m | media=-1.831293 N·m | RMS=1.831293 N·m | validas=2001 | ausentes=0\n  Pausa en retorno: max_abs=0.029400 N·m | min=-0.029400 N·m | max=-0.029400 N·m | media=-0.029400 N·m | RMS=0.029400 N·m | validas=2001 | ausentes=0\n\njoint_3\n  Movimiento: max_abs=0.222131 N·m | min=-0.222131 N·m | max=-0.029400 N·m | media=-0.126351 N·m | RMS=0.145743 N·m | validas=10004 | ausentes=0\n  Pausa en objetivo: max_abs=0.222131 N·m | min=-0.222131 N·m | max=-0.222131 N·m | media=-0.222131 N·m | RMS=0.222131 N·m | validas=2001 | ausentes=0\n  Pausa en retorno: max_abs=0.029400 N·m | min=-0.029400 N·m | max=-0.029400 N·m | media=-0.029400 N·m | RMS=0.029400 N·m | validas=2001 | ausentes=0\n\njoint_4\n  Movimiento: max_abs=0.222131 N·m | min=-0.222131 N·m | max=-0.029400 N·m | media=-0.126263 N·m | RMS=0.145657 N·m | validas=10004 | ausentes=0\n  Pausa en objetivo: max_abs=0.222131 N·m | min=-0.222131 N·m | max=-0.222131 N·m | media=-0.222131 N·m | RMS=0.222131 N·m | validas=2001 | ausentes=0\n  Pausa en retorno: max_abs=0.029400 N·m | min=-0.029400 N·m | max=-0.029400 N·m | media=-0.029400 N·m | RMS=0.029400 N·m | validas=2001 | ausentes=0\n\njoint_5\n  Movimiento: max_abs=0.001087 N·m | min=-0.001087 N·m | max=0.000001 N·m | media=-0.000422 N·m | RMS=0.000597 N·m | validas=10004 | ausentes=0\n  Pausa en objetivo: max_abs=0.001087 N·m | min=-0.001087 N·m | max=-0.001087 N·m | media=-0.001087 N·m | RMS=0.001087 N·m | validas=2001 | ausentes=0\n  Pausa en retorno: max_abs=0.000000 N·m | min=0.000000 N·m | max=0.000000 N·m | media=0.000000 N·m | RMS=0.000000 N·m | validas=2001 | ausentes=0\n\nLos resultados representan estados simulados de Gazebo, no mediciones de un robot físico.
